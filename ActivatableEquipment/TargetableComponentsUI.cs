@@ -1556,7 +1556,7 @@ namespace CustomActivatableEquipment {
     }
     public void Init() {
       RectTransform rectTransform = this.GetComponent<RectTransform>();
-      settingsButton = listItem.GetComponentInChildren<LanceMechEquipmentListItemButton>();
+      settingsButton = listItem.GetComponentInChildren<LanceMechEquipmentListItemButton>(true);
       if (settingsButton == null) {
         GameObject itemGO = new GameObject("settingsImg");
         itemGO.transform.SetParent(listItem.gameObject.transform);
@@ -1581,7 +1581,7 @@ namespace CustomActivatableEquipment {
         settingsButton.svg = svg;
         settingsButton.img = img;
       }
-      settingsButton = listItem.GetComponentInChildren<LanceMechEquipmentListItemButton>();
+      settingsButton = listItem.GetComponentInChildren<LanceMechEquipmentListItemButton>(true);
       settingsButton.parent = this;
       if ((this.componentRef != null)&&(this.componentRef.Def != null)) {
         settingsButton.img.gameObject.SetActive(this.componentRef.Def.isHasTarget());
