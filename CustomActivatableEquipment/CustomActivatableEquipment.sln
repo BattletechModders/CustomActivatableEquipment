@@ -5,7 +5,7 @@ VisualStudioVersion = 15.0.28010.0
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CustomActivatableEquipment", "CustomActivatableEquipment\CustomActivatableEquipment.csproj", "{014D4AE8-B2F3-4378-B063-F6FB2AC00257}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ComponentRefInjector", "ComponentRefInjector\ComponentRefInjector.csproj", "{994426BB-627E-472D-A92A-4C1357A3926A}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CAEInjector", "CAEInjector\CAEInjector.csproj", "{994426BB-627E-472D-A92A-4C1357A3926A}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution

@@ -22,9 +22,9 @@
 		</AssemblySearchPaths>
     <DisableImplicitFrameworkReferences>true</DisableImplicitFrameworkReferences>
     <DebugType>none</DebugType>
-    <AssemblyTitle>CAEComponentRefInjector</AssemblyTitle>
-    <Product>CAEComponentRefInjector</Product>
-    <Copyright>Copyright © 2024</Copyright>
+    <AssemblyTitle>CAEInjector</AssemblyTitle>
+    <Product>CAEInjector</Product>
+    <Copyright>Copyright © 2026</Copyright>
     <AssemblyVersion>2.0.0</AssemblyVersion>
     <FileVersion>2.0.0</FileVersion>
     <LangVersion>12</LangVersion>
@@ -34,11 +34,6 @@
     <Copy SourceFiles="$(TargetPath)" DestinationFolder="$(BattleTechGameDir)\Mods\ModTek\Injectors" Condition="'$(BattleTechGameDir)' != '' And Exists('$(BattleTechGameDir)\Mods\ModTek\Injectors')" />
     <Copy SourceFiles="$(TargetPath)" DestinationFolder="$(BattleTechGameDir)\Mods_CBDE\ModTek\Injectors" Condition="'$(BattleTechGameDir)' != '' And Exists('$(BattleTechGameDir)\Mods_CBDE\ModTek\Injectors')" />
   </Target>
-
-  <PropertyGroup>
-    <!-- avoids IgnoresAccessChecksToAttribute warnings -->
-    <PublicizerRuntimeStrategies>Unsafe</PublicizerRuntimeStrategies>
-  </PropertyGroup>
 
   <ItemGroup>
     <Compile Remove="Component\**" />
@@ -50,6 +45,14 @@
   </ItemGroup>
 
   <ItemGroup>
+    <Reference Include="Assembly-CSharp">
+      <Private>False</Private>
+    </Reference>
+    
+    <Reference Include="ModTek">
+      <HintPath>$(DeployedModPath)\..\..\ModTek\lib\ModTek.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
 
     <Reference Include="Mono.Cecil">
       <HintPath>$(DeployedModPath)\..\..\ModTek\lib\Mono.Cecil.dll</HintPath>
@@ -65,10 +68,6 @@
     </Reference>
     <Reference Include="Mono.Cecil.Rocks">
       <HintPath>$(DeployedModPath)\..\..\ModTek\lib\Mono.Cecil.Rocks.dll</HintPath>
-      <Private>False</Private>
-    </Reference>
-
-    <Reference Include="Microsoft.CSharp">
       <Private>False</Private>
     </Reference>
 
